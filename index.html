@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K. Chamara - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">K. Chamara</div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content fade-in">
+                <h1 class="hero-name">K. Chamara</h1>
+                <h2 class="hero-title">Aspiring Software Engineer | Undergraduate at SLIIT</h2>
+                <p class="hero-tagline">Passionate about Mobile & Web Development</p>
+                <a href="#contact" class="btn btn-primary">Download CV</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="100" cy="100" r="80" fill="#6366f1"/>
+                            <text x="100" y="110" font-size="60" fill="white" text-anchor="middle" font-weight="bold">KC</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-description">
+                        I'm a dedicated undergraduate student at SLIIT with a passion for creating innovative software solutions. 
+                        My journey in software engineering has been driven by curiosity and a desire to build applications that 
+                        make a difference. I specialize in mobile and web development, constantly learning new technologies and 
+                        best practices to enhance my skills. When I'm not coding, I enjoy exploring new frameworks, contributing 
+                        to open-source projects, and staying updated with the latest industry trends.
+                    </p>
+                    <div class="skills-list">
+                        <h3>Core Skills</h3>
+                        <ul>
+                            <li>Mobile App Development</li>
+                            <li>Web Development</li>
+                            <li>OOP (Object-Oriented Programming)</li>
+                            <li>SQL</li>
+                            <li>Software Design Principles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">E-Commerce Mobile App</h3>
+                    </div>
+                    <p class="project-description">
+                        A full-featured mobile e-commerce application with user authentication, product catalog, 
+                        shopping cart, and payment integration. Built with modern mobile development practices.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">React Native</span>
+                        <span class="tech-badge">Firebase</span>
+                        <span class="tech-badge">Node.js</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Task Management Web App</h3>
+                    </div>
+                    <p class="project-description">
+                        A responsive web application for managing tasks and projects with real-time collaboration features. 
+                        Includes drag-and-drop functionality and team management capabilities.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">TypeScript</span>
+                        <span class="tech-badge">MongoDB</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Weather Forecast API</h3>
+                    </div>
+                    <p class="project-description">
+                        A RESTful API service for weather forecasting with data caching and rate limiting. 
+                        Includes comprehensive documentation and supports multiple data formats.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">Flask</span>
+                        <span class="tech-badge">PostgreSQL</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">View on GitHub</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Social Media Dashboard</h3>
+                    </div>
+                    <p class="project-description">
+                        An analytics dashboard for social media metrics with interactive charts and real-time updates. 
+                        Features data visualization and export capabilities.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-badge">Vue.js</span>
+                        <span class="tech-badge">D3.js</span>
+                        <span class="tech-badge">Express</span>
+                    </div>
+                    <a href="https://github.com" target="_blank" class="btn btn-secondary">View on GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-icon">📱</div>
+                    <h3>Mobile Development</h3>
+                    <p>React Native, Flutter, iOS, Android</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🌐</div>
+                    <h3>Web Development</h3>
+                    <p>React, Vue.js, HTML5, CSS3, JavaScript</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">💻</div>
+                    <h3>Programming</h3>
+                    <p>Java, Python, JavaScript, TypeScript</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🗄️</div>
+                    <h3>Databases</h3>
+                    <p>SQL, MongoDB, PostgreSQL, Firebase</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">⚙️</div>
+                    <h3>Tools & Frameworks</h3>
+                    <p>Git, Node.js, Express, REST APIs</p>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">🎨</div>
+                    <h3>Design Principles</h3>
+                    <p>OOP, SOLID, Design Patterns, Agile</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p class="contact-description">
+                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. 
+                        Feel free to reach out!
+                    </p>
+                    <div class="social-links">
+                        <a href="mailto:your.email@example.com" class="social-link" target="_blank">
+                            <span class="social-icon">✉️</span>
+                            <span>Email</span>
+                        </a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank">
+                            <span class="social-icon">💼</span>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com" class="social-link" target="_blank">
+                            <span class="social-icon">🔗</span>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 K. Chamara. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
